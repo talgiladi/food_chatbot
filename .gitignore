@@ -92,3 +92,4 @@ pytype/
 cython_debug/
 # PyCharm
 idea/
+openai_config.json
